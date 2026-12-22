@@ -61,7 +61,8 @@ taskflow/
 
 5. Open the local URL displayed in your terminal.
 
-Author:
+Author
+
 Sameeha A
 
 - LinkedIn: https://www.linkedin.com/in/sameeha-a/
